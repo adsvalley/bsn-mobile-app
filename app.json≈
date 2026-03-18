@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Ads Valley",
+    "slug": "ads-valley",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#060610"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "io.adsvalley.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#060610"
+      },
+      "package": "io.adsvalley.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [],
