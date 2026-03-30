@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "BODY SHOP Nutrition",
+    "slug": "body-shop-nutrition",
+    "version": "1.0.6",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "splash": {
+      "image": "./assets/logo.png",
+      "backgroundColor": "#111111"
+    },
+    "android": {
+      "package": "tn.bodyshop.nutrition",
+      "versionCode": 7,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "softwareKeyboardLayoutMode": "pan"
+    },
+    "ios": {
+      "bundleIdentifier": "tn.bodyshop.nutrition",
+      "buildNumber": "1.0.0",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f8cd3210-27a3-4ed5-aa49-f73e717f4d03"
+      }
+    },
+    "owner": "baalouch",
+    "plugins": [
+      [
+        "expo-navigation-bar",
+        {
+          "position": "absolute",
+          "visibility": "hidden"
+        }
+      ]
+    ]
+  }
+}
